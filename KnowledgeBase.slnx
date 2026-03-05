@@ -1,3 +1,3 @@
 <Solution>
-  <Project Path="KnowledgeBase.APP/KnowledgeBase.APP.csproj" />
+  <Project Path="KnowledgeBase.CLI/KnowledgeBase.CLI.csproj" />
 </Solution>
