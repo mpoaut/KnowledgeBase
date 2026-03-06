@@ -2,6 +2,9 @@ using KnowledgeBase.CLI.Models;
 
 namespace KnowledgeBase.CLI.Services;
 
+/// <summary>
+/// 业务逻辑（新增、列表等）
+/// </summary>
 public sealed class KnowledgeService
 {
     private readonly List<KnowledgeItem> _items = [];
