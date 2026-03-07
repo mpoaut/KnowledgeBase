@@ -98,7 +98,7 @@ public sealed class ConsoleApp
     private static void ShowMainMenu()
     {
         TryClear();
-        WriteHeader("KnowledgeBase V0");
+        WriteHeader("KnowledgeBase V1");
         Console.WriteLine("1. Add Knowledge Item");
         Console.WriteLine("2. List Knowledge Items");
         Console.WriteLine("0. Exit");
