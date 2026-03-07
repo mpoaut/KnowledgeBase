@@ -1,13 +1,20 @@
-using KnowledgeBase.CLI.Models;
+﻿using KnowledgeBase.CLI.Models;
 
 namespace KnowledgeBase.CLI.Services;
 
-/// <summary>
-/// 业务逻辑（新增、列表等）
-/// </summary>
 public sealed class KnowledgeService
 {
     private readonly List<KnowledgeItem> _items = [];
+
+    public KnowledgeService(IEnumerable<KnowledgeItem>? seedItems = null)
+    {
+        if (seedItems is null)
+        {
+            return;
+        }
+
+        _items.AddRange(seedItems);
+    }
 
     public KnowledgeItem AddItem(string title, string content, IEnumerable<string> tags)
     {
